@@ -221,7 +221,7 @@ class Parse<State> implements PartialParse {
     let end = Math.min(parseEnd, this.chunkStart + C.ChunkSize)
     // Parse just a little bit more than the viewport.
     let overbuffer = 5000;
-    let viewportEnd = context.viewport.to + overbuffer;
+    let viewportEnd = context ? context.viewport.to + overbuffer : parseEnd
     if (context) end = Math.min(end, viewportEnd)
     while (this.parsedPos < end) this.parseLine(context)
     if (this.chunkStart < this.parsedPos) this.finishChunk()

@@ -35,7 +35,8 @@
   },
   "devDependencies": {
     "@codemirror/buildhelper": "^1.0.0",
-    "@lezer/javascript": "^1.0.0"
+    "@lezer/javascript": "^1.0.0",
+    "ist": "^1.1.7"
   },
   "repository": {
     "type": "git",
